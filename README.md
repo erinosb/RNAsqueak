@@ -64,8 +64,8 @@ $ cd ..
  
 To run this script...
  
-1. Set up a directory structure
-2. Ensure you have fastq files in your 01_input folder
+1. [Set up a directory structure](https://github.com/erinosb/RNAsqueak#1-set-up-a-directory-structure)
+2. [Ensure you have fastq files in your 01_input folder](https://github.com/erinosb/RNAsqueak#2-ensure-you-have-fastq-files-in-your-01_input-folder)
 2. Create a metadata file
 3. Gather the genome files you'll need
    - Download your genome (.fasta files)
