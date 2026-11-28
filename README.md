@@ -7,6 +7,8 @@ A paired-end RNA-seq pipeline designed for the Colorado State University course 
 
 [DSCI512: RNA-seq data analysis](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/tree/main)
 
+Detailed instructions: [Automation]()
+
 -----
 
 # Installation
@@ -51,6 +53,10 @@ $ cd ..
 -----
 
 # Roadmap
+
+<p align="center">
+<img width="75%" alt="RNAsqueak roadmap" src="images/RNAsqueak_map.png">
+</p>
 
 -----
 
