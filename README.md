@@ -66,16 +66,17 @@ To run this script...
  
 1. [Set up a directory structure](https://github.com/erinosb/RNAsqueak#1-set-up-a-directory-structure)
 2. [Ensure you have fastq files in your 01_input folder](https://github.com/erinosb/RNAsqueak#2-ensure-you-have-fastq-files-in-your-01_input-folder)
-2. Create a metadata file
-3. Gather the genome files you'll need
+3. [Create a metadata file](https://github.com/erinosb/RNAsqueak#3-create-a-metadata-file)
+4. [Gather the genome files you'll need](https://github.com/erinosb/RNAsqueak#4-gather-the-genome-files-youll-need)
    - Download your genome (.fasta files)
    - Build an index out of your genome (.ht2 files)
    - Download (or obtain) an annotation file (.gtf or .gff)
-4. Modify the **execute** script
-5. Modify the **analyzer** script. Point it to the genome, index, .gtf, input folder, and .fastq files
-6. Run the script
-7. Merge the counts files
-8. Clean up the project
+5. [Modify the **execute** script](https://github.com/erinosb/RNAsqueak#5-modify-the-execute-script)
+6. [Modify the **analyzer** script.](https://github.com/erinosb/RNAsqueak#6-modify-the-analyzer-script)
+    - Point it to the genome, index, .gtf, input folder, and .fastq files
+7. [Run the script](https://github.com/erinosb/RNAsqueak#7-run-the-scripts)
+8. [Merge the counts files](https://github.com/erinosb/RNAsqueak#8-merge-the-counts-files)
+9. [Clean up the project](https://github.com/erinosb/RNAsqueak#9-clean-up-the-project)
  
 ----
 
