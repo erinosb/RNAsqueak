@@ -35,7 +35,7 @@
 # Replace <metadata> to your metadata file including its relative or absolute path. Mine looks like this...
 # metadata=../01_input/metadata_gomezOrte.txt
 
-metadata=<yourmetadatafile.txt>
+metadata="<yourmetadatafile.txt>"
 
 
 ##############################

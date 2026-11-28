@@ -28,8 +28,9 @@ day=`date +%Y-%m-%d`
 
 
 # Select the metadata file. Replace <metadata.txt> with your metadata path and file. 
-# Mine looks like: metadata=../01_input/metadata_gomezOrte.txt
-metadata=<metadata.txt> 
+# Mine looks like: metadata="../01_input/metadata_gomezOrte.txt"
+
+metadata="<yourmetadatafile.txt>"
 
 ########################
 # MERGE FILES
