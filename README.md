@@ -284,6 +284,41 @@ $ sbatch --array=0-17 execute_pipeline.sbatch
 
 ------
 
+# Output 
+
+**The fastp, hisat2, featureCounts, and file conversion output files for all samples will be found in 03_output:**
+
+It will look like so after running the cleanup script:
+
+```bash
+$ tree 03_output
+2026-11-28_output/
+├── 01_fastp
+│   └── EG01
+│       ├── EG01_report.html
+│       └── EG01_report.json
+├── 02_hisat2
+│   └── EG01_summary.txt
+├── 03_feature
+│   ├── EG01_counts.txt
+│   └── EG01_counts.txt.summary
+└── 04_samtools
+    ├── EG01_sort.bam
+    ├── EG01_sort.bam.bai
+    └── EG01_sort.bw
+```
+
+**If you run merge_count_files.sh, the output will be found here:**
+
+```bash
+2026-11-28_output/
+└── 03_feature
+    └── 2026-11-28_merged_counts.txt
+```
+
+
+------
+
 # Credits
 
 
