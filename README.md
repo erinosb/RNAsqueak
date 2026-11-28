@@ -3,7 +3,7 @@ A paired-end RNA-seq pipeline designed for the Colorado State University course 
 
 ----
 
-*This is a simple set of wrappers and tools for RNA-seq analysis. These tools were designed for the DSCI512 RNA-seq analysis class at Colorado State University*
+*This is a simple set of wrappers and tools for RNA-seq analysis. These tools were designed for the DSCI512 RNA-seq analysis class at Colorado State University. These tools are designed to be run on the ALPINE High Performance Compute System at the University of Colorado Boulder. These scripts can be modified for your own HPC system.*
 
 **Course Website:** [DSCI512: RNA-seq data analysis](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/tree/main)
 
@@ -315,15 +315,19 @@ $ tree 03_output
     └── 2026-11-28_merged_counts.txt
 ```
 
+**Next steps**
+
+  - Use the `merged_counts.txt` and `metadata_file.txt` as input for a DESeq2 analysis to normalize the samples and identify differentially expressed genes between conditions.
+  - Use the .bw and .bam files to view lovely genome browser shots using `UCSC Genome Browser` or `IGV`. 
 
 ------
 
 # Credits
 
 
-Author: Erin Osborne Nishimura, PhD
+**Author:** Erin Osborne Nishimura, PhD
 
-Affilitation: Colorado State University
+**Affilitation:** Colorado State University
 
 
 ------
@@ -331,6 +335,13 @@ Affilitation: Colorado State University
 # Citation
 
 A simple acknowledgement to Erin Osborne Nishimura in pubications is the most that is required. 
+
+Please acknowledge ALPINE using the following acknowledgement and citation in your manuscripts:
+
+> “This work utilized the Alpine High-Performance Computing resource at the University of Colorado Boulder. Alpine is jointly funded by the University of Colorado Boulder, the University of Colorado Anschutz, Colorado State University, and the National Science Foundation (award 2201538).”
+
+  - DOI: https://doi.org/10.25811/k3w6-pk81
+  - Citation: University of Colorado Boulder Research Computing. (2023). Alpine. University of Colorado Boulder. https://doi.org/10.25811/k3w6-pk81
 
 -----
 
