@@ -4,8 +4,9 @@
 #SBATCH --nodes=1                          # this script is designed to run on one node
 #SBATCH --ntasks=2                         # modify this number to reflect how many cores you want to use (up to 24)
 #SBATCH --time=00:15:00                    # modify this number to reflect how much time to request
-#SBATCH --partition=amilan                 # modify this to reflect which queue you want to use.
-#SBATCH --mail-type=END                    # Keep these two lines of code if you want an e-mail sent to you when it is complete.
+#SBATCH --partition=acpu
+#SBATCH --qos=cpu-normal
+#SBATCH --mail-type=end.                   # Keep these two lines of code if you want an e-mail sent to you when it is complete.
 #SBATCH --mail-user=<youremailhere@colostate.edu>            # add your e-mail here
 #SBATCH --output=log-RNAseqpipe-%j.out     # this will capture all output in a logfile with %j as the job #
 
@@ -54,7 +55,7 @@ echo $line
 ######################################################
 
 # Execute this script to analyze samples in your metadata file
-bash analyze_RNAseq_241117.sh $SLURM_NTASKS $line 
+bash analyze_RNAsqueak.sh $SLURM_NTASKS $line 
 
 
 #############################
@@ -62,4 +63,4 @@ bash analyze_RNAseq_241117.sh $SLURM_NTASKS $line
 #############################
 
 ## Execute the cleanup script to zip .fastq files and delete extra files
-#bash cleanup_RNAseq_241117.sh $line 
+#bash cleanup_RNAsqueak.sh $line 

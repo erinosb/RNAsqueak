@@ -2,13 +2,13 @@
 
 ################################################
 # Program:
-# RNAseq_cleanup_241117.sh
+# cleanup_RNAsqueak.sh
 #
 # Author:
 # Erin Osborne Nishimura
 #
 # Date initiated:
-# November 17, 2024
+# November 28, 2026
 #
 # Description:
 #
@@ -20,7 +20,7 @@
 #           Metadata file should be placed within the inputdir directory.
 # 
 # Executed with:
-# bash RNAseq_cleanup_241117.sh <line from metadata.txt>
+# bash cleanup_RNAsqueak.sh <line from metadata.txt>
 ################################################
 
 echo -e ">>> INITIATING cleanup with command:\n\t$0 $@"

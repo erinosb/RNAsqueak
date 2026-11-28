@@ -2,7 +2,7 @@
 
 ################################################
 # PROGRAM:
-# analyze_RNAseq_241117.sh
+# analyze_RNAsqueak.sh
 #
 # DESCRIPTION:
 # This is a very basic RNA-seq pipeline that I use for analyzing paired-end fastq reads. 
@@ -15,7 +15,7 @@
 # Erin Osborne Nishimura
 #
 # START DATE:
-# November 17,2024
+# November 28, 2026
 #
 # DEPENDENCIES:
 # 	Requires the installation of the follwing software: 
@@ -51,7 +51,7 @@
 #								sequence (.fa above).
 #
 # USAGE:
-# $ bash analyze_RNAseq_241117.sh <number of threads> <line of metadata.txt> 
+# $ bash analyze_RNAsqueak.sh <number of threads> <line of metadata.txt> 
 #
 # OUTPUT:
 #
