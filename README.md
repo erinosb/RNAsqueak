@@ -128,8 +128,6 @@ Within your 01_input directory, create a metadata file. See [The Pipeline](https
 > [!NOTE]
 > If you only have one condition (strain, for example), you won't need column # 6.
 
-See [The Pipeline](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-5_Pipeline.md) for more detailed information on the metadata file.
-
 **Example: metadata_gomezOrte.txt file**
 
 ```bash
@@ -153,6 +151,10 @@ SRR5832197_1.fastq	SRR5832197_2.fastq	EG16	16_Bsubtilis_25_1	Bsubtilis	25	1
 SRR5832198_1.fastq	SRR5832198_2.fastq	EG17	17_Bsubtilis_25_2	Bsubtilis	25	2
 SRR5832199_1.fastq	SRR5832199_2.fastq	EG18	18_Bsubtilis_25_3	Bsubtilis	25	3
 ```
+
+Make sure your metadata file is located in `01_input`
+
+See [The Pipeline](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-5_Pipeline.md) for more detailed information on the metadata file.
 
 ----
 
