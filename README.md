@@ -7,10 +7,6 @@ A paired-end RNA-seq pipeline designed for the Colorado State University course 
 
 [DSCI512: RNA-seq data analysis](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/tree/main)
 
-Author: Erin Osborne Nishimura, PhD
-
-Affilitation: Colorado State University
-
 -----
 
 # Installation
@@ -51,6 +47,10 @@ $ cp *.sh ..
 $ cd ..
 ```
 </details>
+
+-----
+
+# Roadmap
 
 -----
 
@@ -275,3 +275,24 @@ Again, run with:
 $ sbatch --array=0-17 execute_pipeline.sbatch
 ```
 
+------
+
+# Credits
+
+
+Author: Erin Osborne Nishimura, PhD
+
+Affilitation: Colorado State University
+
+
+------
+
+# Citation
+
+A simple acknowledgement to Erin Osborne Nishimura in pubications is the most that is required. 
+
+-----
+
+# Contact 
+
+Please contact Erin Osborne Nishimura for inquiries on this pipeline. 
