@@ -150,6 +150,7 @@ SRR5832199_1.fastq	SRR5832199_2.fastq	EG18	18_Bsubtilis_25_3	Bsubtilis	25	3
 
 ----
 
+
 ### 4. Gather the genome files you'll need
 
    - Download your genome (.fasta files)
@@ -158,6 +159,7 @@ SRR5832199_1.fastq	SRR5832199_2.fastq	EG18	18_Bsubtilis_25_3	Bsubtilis	25	3
    - Know the paths of these files 
 
 See [Building Indexes](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-6_Building_Indexes.md) for more detailed information on this proccess.  
+
 
 ----
 
@@ -218,6 +220,7 @@ $ sbatch --array=0-17 execute_pipeline.sbatch
   - If it worked, you should have a directory in your output file labeled with today's date.
   - Within that output directory, you should have folders for different steps of the pipeline `01_fastp`, `02_hisat2`, etc. 
   - Within the first two sub-directories, you should have files corresponding to samples `EG01` and `EG02`. 
+
 
 -----
 
