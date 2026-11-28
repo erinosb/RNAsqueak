@@ -5,9 +5,9 @@ A paired-end RNA-seq pipeline designed for the Colorado State University course 
 
 *This is a simple set of wrappers and tools for RNA-seq analysis. These tools were designed for the DSCI512 RNA-seq analysis class at Colorado State University*
 
-[DSCI512: RNA-seq data analysis](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/tree/main)
+**Course Website:** [DSCI512: RNA-seq data analysis](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/tree/main)
 
-Detailed instructions: [Automation]()
+**Detailed instructions:** [Automation]()
 
 -----
 
