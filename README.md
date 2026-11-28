@@ -7,6 +7,10 @@ A paired-end RNA-seq pipeline designed for the Colorado State University course 
 
 [DSCI512: RNA-seq data analysis](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/tree/main)
 
+Author: Erin Osborne Nishimura, PhD
+
+Affilitation: Colorado State University
+
 -----
 
 # Installation
