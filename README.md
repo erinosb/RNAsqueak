@@ -175,6 +175,8 @@ metadata=../01_input/metadata_gomezOrte.txt
 ```
 
   - Ensure you have the analyzer script set to run and the cleanup script set off (commented out). You should see a pound sign in front of the cleanup script line. 
+
+-----
  
 ## 6. Modify the **analyzer** script
 
