@@ -73,7 +73,7 @@ To run this script...
  
 ----
 
-## 1. Create a directory structure
+## 1. Set up a directory structure
 
 This script is designed to be run with a directory structure like so:
 
@@ -87,6 +87,7 @@ $ mkdir 01_input 02_scripts 03_output
   * **02_scripts** - copy the scripts for this analysis to this directory
   * **03_output** - output will populate here based on date. 
 
+----
 
 ## 2. Ensure you have fastq files in your 01_input folder
 
@@ -102,10 +103,11 @@ $ ls
 
 See [Data Acquisition](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-4_Data_Acquisition.md) for more information on obtaining .fastq files from the SRA repository. 
  
+---- 
  
-### 3. Create a metadata file
+## 3. Create a metadata file
  
-Within your 01_input directory, make sure you have a metadata file. For more instructions on this process.
+Within your 01_input directory, make sure you have a metadata file. See [The Pipeline](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-5_Pipeline.md) for more detailed information on the metadata file. 
 
 **Your Metadata document should be in the form:**
 
@@ -122,12 +124,10 @@ Within your 01_input directory, make sure you have a metadata file. For more ins
 > [!NOTE]
 > If you only have one condition (strain, for example), you won't need column # 6.
 
-**Example:**
+**Example: metadata_gomezOrte.txt file**
 
-`metadata_gomezOrte.txt`
-- Copy and paste:
-
-```
+```bash
+$ more metadata_gomezOrte.txt
 SRR5832182_1.fastq	SRR5832182_2.fastq	EG01	01_Ecoli_15_1	Ecoli	15	1
 SRR5832183_1.fastq	SRR5832183_2.fastq	EG02	02_Ecoli_15_2	Ecoli	15	2
 SRR5832184_1.fastq	SRR5832184_2.fastq	EG03	03_Ecoli_15_3	Ecoli	15	3
@@ -148,8 +148,8 @@ SRR5832198_1.fastq	SRR5832198_2.fastq	EG17	17_Bsubtilis_25_2	Bsubtilis	25	2
 SRR5832199_1.fastq	SRR5832199_2.fastq	EG18	18_Bsubtilis_25_3	Bsubtilis	25	3
 ```
 
-See [The Pipeline](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-5_Pipeline.md) for more detailed information on the metadata file. 
- 
+----
+
 ### 4. Gather the genome files you'll need
 
    - Download your genome (.fasta files)
@@ -158,6 +158,8 @@ See [The Pipeline](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing
    - Know the paths of these files 
 
 See [Building Indexes](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-6_Building_Indexes.md) for more detailed information on this proccess.  
+
+----
 
 ### 5. Modify the **execute** script
 
@@ -208,18 +210,20 @@ $ sbatch --array=0-17 execute_pipeline.sbatch
 ```
  
 > [!NOTE]
-> The option --array=0-m is set such that m = <number of samples> - 1. 
+> The option --array=0-m is set such that m = `<number of samples>` - 1. 
 
 
 **Did it work?**
 
   - If it worked, you should have a directory in your output file labeled with today's date.
   - Within that output directory, you should have folders for different steps of the pipeline `01_fastp`, `02_hisat2`, etc. 
-  - Within the first two sub-directories, you should have files corresponding to samples EG01 and EG02. 
+  - Within the first two sub-directories, you should have files corresponding to samples `EG01` and `EG02`. 
+
+-----
 
 ## 8. Merge the counts files
 
-In the next step of our project, we will need the counts.txt files that are located in **03_feature** sub-directory. These are each separate. To merge them into a single file for download, we need to run a quick little merge script.
+In the next step of our project, we will need the counts.txt files that are located in `03_feature` sub-directory. These are each separate. To merge them into a single file for download, we need to run a quick little merge script.
 
   - Open the file **merge_counts_files.sh
   - Modify the MODIFY THIS SECTION part to match A) the date of your output folder and B) your metadata file.
@@ -229,11 +233,13 @@ In the next step of our project, we will need the counts.txt files that are loca
 $ bash merge_counts_files.sh
 ```
 
+-----
+
 ## 9. Clean up the project
 
 I included a script that automates the process of compressing files and deleting temp files. This is located in the same directory you cloned from github. To use this script:
 
- - Copy the cleanup script cleanup_RNAsqueak.sh into the 02_scripts directory (move it one directory up).
+ - Copy the cleanup script cleanup_RNAsqueak.sh into the `02_scripts` directory (move it one directory up).
  - Modify the “Modify this Section” part of the clean script.
  - Modify the execute_pipeline.sbatch script to 1) comment out the line that runs the RNAseq_analyzer script, 2) remove the commenting from the line that runs the cleanup script, and 3) add the metadata path to ~Line26
  - It should now look like this:
@@ -253,6 +259,7 @@ I included a script that automates the process of compressing files and deleting
 
 ## Execute the cleanup script to zip .fastq files and delete extra files
 bash cleanup_RNAsqueak.sh $line 
+
 ```
 
 Again, run with:
