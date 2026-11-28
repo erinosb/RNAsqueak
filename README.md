@@ -151,7 +151,7 @@ SRR5832199_1.fastq	SRR5832199_2.fastq	EG18	18_Bsubtilis_25_3	Bsubtilis	25	3
 ----
 
 
-### 4. Gather the genome files you'll need
+## 4. Gather the genome files you'll need
 
    - Download your genome (.fasta files)
    - Build an index out of your genome (.ht2 files)
@@ -163,7 +163,7 @@ See [Building Indexes](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequen
 
 ----
 
-### 5. Modify the **execute** script
+## 5. Modify the **execute** script
 
   - Open the **execute_pipeline.sbatch** script in a text editor.
   - Add your e-mail if you'd like to receive e-mail updates when your job completes
@@ -202,6 +202,8 @@ genomefa="/scratch/alpine/erinnish@colostate.edu/DSCI512/PROJ02_ce11IndexBuild/c
 gtffile="/scratch/alpine/erinnish@colostate.edu/DSCI512/PROJ02_ce11IndexBuild/ce11_annotation_ensembl_to_ucsc.gtf"
 
 ```
+
+-----
 
  ## 7. Run the scripts
  
