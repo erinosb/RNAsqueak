@@ -179,7 +179,7 @@ See [Building Indexes](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequen
   - Mine looks like:
 
 ```bash
-metadata=../01_input/metadata_gomezOrte.txt
+metadata="../01_input/metadata_gomezOrte.txt"
 ```
 
   - Ensure you have the analyzer script set to run and the cleanup script set off (commented out). You should see a pound sign in front of the cleanup script line. 
