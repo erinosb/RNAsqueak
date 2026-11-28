@@ -85,9 +85,9 @@ To run this script...
 This script is designed to be run with a directory structure like so:
 
 ```bash
-$ pwd
-<yourDesiredDirectory>
-$ mkdir 01_input 02_scripts 03_output
+$ cd <yourDesiredDirectory>            # Navigate to your desired directory
+$ ls
+01_input 02_scripts 03_output          # Create the following directory structure if you don't already have it
 ```
 
   * **01_input** - place your .fastq files and metadata file here
@@ -98,14 +98,11 @@ $ mkdir 01_input 02_scripts 03_output
 
 ## 2. Ensure you have fastq files in your 01_input folder
 
-Let's make sure you have .fastq files in your **01_input** directory:
+Move your .fastq files to `01_input`. Let's make sure you have .fastq files in your **01_input** directory:
  
 ```bash
-# Navigate to the input directory (using cd ../01_input)
-$ pwd
-~/01_input
-
-$ ls
+$ cd <yourinputdirectory> # Navigate your input directory
+$ ls                      # Do you see paired .fastq files here?
 ```
 
 See [Data Acquisition](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-4_Data_Acquisition.md) for more information on obtaining .fastq files from the SRA repository. 
@@ -114,7 +111,7 @@ See [Data Acquisition](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequen
  
 ## 3. Create a metadata file
  
-Within your 01_input directory, make sure you have a metadata file. See [The Pipeline](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-5_Pipeline.md) for more detailed information on the metadata file. 
+Within your 01_input directory, create a metadata file. See [The Pipeline](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-5_Pipeline.md) for more detailed information on the metadata file. 
 
 **Your Metadata document should be in the form:**
 
@@ -130,6 +127,8 @@ Within your 01_input directory, make sure you have a metadata file. See [The Pip
 
 > [!NOTE]
 > If you only have one condition (strain, for example), you won't need column # 6.
+
+See [The Pipeline](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/blob/main/01_modules/Week2/2-5_Pipeline.md) for more detailed information on the metadata file.
 
 **Example: metadata_gomezOrte.txt file**
 
