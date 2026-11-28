@@ -342,7 +342,6 @@ Please acknowledge ALPINE using the following acknowledgement and citation in yo
 
 > “This work utilized the Alpine High-Performance Computing resource at the University of Colorado Boulder. Alpine is jointly funded by the University of Colorado Boulder, the University of Colorado Anschutz, Colorado State University, and the National Science Foundation (award 2201538).”
 
-  - DOI: https://doi.org/10.25811/k3w6-pk81
   - Citation: University of Colorado Boulder Research Computing. (2023). Alpine. University of Colorado Boulder. https://doi.org/10.25811/k3w6-pk81
 
 -----
