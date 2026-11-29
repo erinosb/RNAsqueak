@@ -181,7 +181,7 @@ The execute script, `execute_pipeline.sbatch` is designed to run on the ALPINE H
 To run the analysis, you will modify the execute script (this step) and analyzer script (step 6) and run them (step 7) like so:
 
 <p align="center">
-<img width="75%" alt="RNAsqueak roadmap" src="images/RNAsqueak_analyze.png">
+<img width="85%" alt="RNAsqueak roadmap" src="images/RNAsqueak_analyze.png">
 </p>
 
   - Open the **execute_pipeline.sbatch** script in a text editor.
@@ -265,7 +265,7 @@ $ bash merge_counts_files.sh
 I included a script that automates the process of compressing files and deleting temp files. This is located in the same directory you cloned from github. This script runs like so...
 
 <p align="center">
-<img width="75%" alt="RNAsqueak roadmap" src="images/RNAsqueak_cleanup.png">
+<img width="85%" alt="RNAsqueak roadmap" src="images/RNAsqueak_cleanup.png">
 </p>
 
  - Modify the “Modify this Section” part of the clean script.
