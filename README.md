@@ -173,6 +173,17 @@ See [Building Indexes](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequen
 
 ## 5. Modify the **execute** script
 
+
+**How it works:**
+
+The execute script, `execute_pipeline.sbatch` is designed to run on the ALPINE HPC system. It takes samples and runs them, in an array fashion, through the pipeline. The pipeline is written out in the script `analyze_RNAsqueak.sh`.
+
+To run the analysis, you will modify the execute script (this step) and analyzer script (step 6) and run them (step 7) like so:
+
+<p align="center">
+<img width="75%" alt="RNAsqueak roadmap" src="images/RNAsqueak_analyze.png">
+</p>
+
   - Open the **execute_pipeline.sbatch** script in a text editor.
   - Add your e-mail if you'd like to receive e-mail updates when your job completes
   - Most importantly, replace <metadatafile> with a path to your metadata file. 
@@ -233,7 +244,6 @@ $ sbatch --array=0-17 execute_pipeline.sbatch
   - Within that output directory, you should have folders for different steps of the pipeline `01_fastp`, `02_hisat2`, etc. 
   - Within the first two sub-directories, you should have files corresponding to samples `EG01` and `EG02`. 
 
-
 -----
 
 ## 8. Merge the counts files
@@ -252,9 +262,12 @@ $ bash merge_counts_files.sh
 
 ## 9. Clean up the project
 
-I included a script that automates the process of compressing files and deleting temp files. This is located in the same directory you cloned from github. To use this script:
+I included a script that automates the process of compressing files and deleting temp files. This is located in the same directory you cloned from github. This script runs like so...
 
- - Copy the cleanup script cleanup_RNAsqueak.sh into the `02_scripts` directory (move it one directory up).
+<p align="center">
+<img width="75%" alt="RNAsqueak roadmap" src="images/RNAsqueak_cleanup.png">
+</p>
+
  - Modify the “Modify this Section” part of the clean script.
  - Modify the execute_pipeline.sbatch script to 1) comment out the line that runs the RNAseq_analyzer script, 2) remove the commenting from the line that runs the cleanup script, and 3) add the metadata path to ~Line26
  - It should now look like this:
