@@ -380,7 +380,7 @@ $ tree 03_output
 
 **Author:** Erin Osborne Nishimura, PhD
 
-**Affilitation:** Colorado State University
+**Affiliation:** Colorado State University
 
 
 ------
@@ -399,7 +399,7 @@ Please acknowledge ALPINE using the following acknowledgement and citation in yo
 
 # References
 
-Chen S. [fastp 1.0: An ultra-fast all-round tool for FASTQ data quality control and preprocessing.](https://onlinelibrary.wiley.com/doi/10.1002/imt2.70078) iMeta 4.5 (2025): e70078 https://doi.org/10.1002/imt2.70078
+Chen S. fastp 1.0: An ultra-fast all-round tool for FASTQ data quality control and preprocessing. iMeta 4.5 (2025): e70078 https://doi.org/10.1002/imt2.70078
 
 Danecek P, Bonfield JK, Liddle J, Marshall J, Ohan V, Pollard MO, Whitwham A, Keane T, McCarthy SA, Davies RM, Li H. Twelve years of SAMtools and BCFtools. Gigascience. 2021 Feb 16;10(2):giab008. doi: 10.1093/gigascience/giab008. PMID: 33590861; PMCID: PMC7931819.
 
