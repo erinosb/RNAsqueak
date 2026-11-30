@@ -173,7 +173,6 @@ See [Building Indexes](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequen
 
 ## 5. Modify the **execute** script
 
-
 **How it works:**
 
 The execute script, `execute_pipeline.sbatch` is designed to run on the ALPINE HPC system. It takes samples and runs them, in an array fashion, through the pipeline. The pipeline is written out in the script `analyze_RNAsqueak.sh`.
@@ -248,7 +247,27 @@ $ sbatch --array=0-17 execute_pipeline.sbatch
 
 ## 8. Merge the counts files
 
-In the next step of our project, we will need the counts.txt files that are located in `03_feature` sub-directory. These are each separate. To merge them into a single file for download, we need to run a quick little merge script.
+In the next step of our project, we will need the counts.txt files that are located in `03_feature` sub-directory. They are typically arranged like so...
+
+```bash
+$ tree 03_output
+2026-11-28_output/
+├── 01_fastp
+├── 01_hisat2
+├── 03_feature
+│   ├── EG01_counts.txt
+│   ├── EG01_counts.txt.summary
+│   ├── EG02_counts.txt
+│   ├── EG02_counts.txt.summary
+│   ├── EG03_counts.txt
+│   ├── EG03_counts.txt.summary
+│   ├── EG04_counts.txt
+│   └── EG04_counts.txt.summary
+└── 04_samtools
+```
+
+
+ These are each separate. To merge them into a single file for download, we need to run a quick little merge script.
 
   - Open the file **merge_counts_files.sh
   - Modify the MODIFY THIS SECTION part to match A) the date of your output folder and B) your metadata file.
@@ -257,6 +276,8 @@ In the next step of our project, we will need the counts.txt files that are loca
 ```bash
 $ bash merge_counts_files.sh
 ```
+
+The resulting `merged_counts.txt` file is located in the same `~/03_output/<date>/03_features/` directory as the individual `counts.txt` files.
 
 -----
 
