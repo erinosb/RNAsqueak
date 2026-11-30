@@ -191,7 +191,7 @@ See [Building Indexes](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequen
 
 **How it works:**
 
-The execute script, `execute_pipeline.sbatch` is designed to run on the ALPINE HPC system. It takes samples and runs them, in an array fashion, through the pipeline. The pipeline is written out in the script `analyze_RNAsqueak.sh`.
+The execute script, `execute_pipeline.sbatch` is designed to run on the ALPINE HPC system, but can easily be modified for other systems. It takes samples and runs them, in an array fashion, through the pipeline. The pipeline is written out in the script `analyze_RNAsqueak.sh`.
 
 To run the analysis, you will modify the execute script (this step) and analyzer script (step 6) and run them (step 7) like so:
 
