@@ -52,6 +52,22 @@ $ cd ..
 
 -----
 
+# Dependencies
+
+This script requires the following software installed and ready to go:
+
+| Software Package  | What it does | Reference |
+|-------------------|--------------|----------------------|
+| [fastp](https://github.com/opengene/fastp) | quality control | Chen et al., 2025 |
+| [bwa](https://github.com/lh3/bwa) | alignment | Li et al., 2009 |
+| [hisat2](https://daehwankimlab.github.io/hisat2/) | alignment | Kim eta l., 2019 |
+| [bedtools](https://bedtools.readthedocs.io/en/stable/) | genomics file conversion | Quinlan et al., 2010 |
+| [samtools](https://github.com/samtools/samtools) | genomics file conversion | Danecek, et al., 2021 |
+| [subread](https://subread.sourceforge.net/) | tabulation | Liao, et al., 2013 |
+| [deeptools](https://github.com/deeptools/deepTools) | heatmaps & file conversion | conda |
+
+-----
+
 # Roadmap
 
 <p align="center">
@@ -269,7 +285,7 @@ $ tree 03_output
 
  These are each separate. To merge them into a single file for download, we need to run a quick little merge script.
 
-  - Open the file **merge_counts_files.sh
+  - Open the file **merge_counts_files.sh**
   - Modify the MODIFY THIS SECTION part to match A) the date of your output folder and B) your metadata file.
   - Run the script like so...
 
@@ -277,7 +293,7 @@ $ tree 03_output
 $ bash merge_counts_files.sh
 ```
 
-The resulting `merged_counts.txt` file is located in the same `~/03_output/<date>/03_features/` directory as the individual `counts.txt` files.
+The resulting `merged_counts.txt` file is located in the same `~/03_output/<date>/03_features/` directory with the individual `counts.txt` files.
 
 -----
 
@@ -335,6 +351,7 @@ $ tree 03_output
 ├── 02_hisat2
 │   └── EG01_summary.txt
 ├── 03_feature
+│   ├── 2026-11-28_merged_counts.txt
 │   ├── EG01_counts.txt
 │   └── EG01_counts.txt.summary
 └── 04_samtools
@@ -377,6 +394,27 @@ Please acknowledge ALPINE using the following acknowledgement and citation in yo
 > “This work utilized the Alpine High-Performance Computing resource at the University of Colorado Boulder. Alpine is jointly funded by the University of Colorado Boulder, the University of Colorado Anschutz, Colorado State University, and the National Science Foundation (award 2201538).”
 
   - Citation: University of Colorado Boulder Research Computing. (2023). Alpine. University of Colorado Boulder. https://doi.org/10.25811/k3w6-pk81
+
+------
+
+# References
+
+Chen S. [fastp 1.0: An ultra-fast all-round tool for FASTQ data quality control and preprocessing.](https://onlinelibrary.wiley.com/doi/10.1002/imt2.70078) iMeta 4.5 (2025): e70078 https://doi.org/10.1002/imt2.70078
+
+Danecek P, Bonfield JK, Liddle J, Marshall J, Ohan V, Pollard MO, Whitwham A, Keane T, McCarthy SA, Davies RM, Li H. Twelve years of SAMtools and BCFtools. Gigascience. 2021 Feb 16;10(2):giab008. doi: 10.1093/gigascience/giab008. PMID: 33590861; PMCID: PMC7931819.
+
+Deboutte W, Salatino A, Maier W, Videm P, Navandar M, Erikson G, Momin S, Caballero-Perez J, Rabbani L, Lopez-Delisle L, Grüning B, Manke T. deepTools4: Faster, Scalable, and Modernized Genomic Data Analysis. bioRxiv. 2026 Nov 13. doi:10.64898/2026.11.11.765524
+
+Kim D, Paggi JM, Park C, Bennett C, Salzberg SL. 2019. Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype. Nat Biotechnol 37: 907–915. 10.1038/s41587-019-0201-4
+
+Li H. and Durbin R. (2009) Fast and accurate short read alignment with Burrows-Wheeler Transform. Bioinformatics, 25:1754-60. [PMID: 19451168]
+
+Liao Y, Smyth GK, Shi W. The Subread aligner: fast, accurate and scalable read mapping by seed-and-vote. Nucleic Acids Res. 2013 May 1;41(10):e108. doi: 10.1093/nar/gkt214. Epub 2013 Apr 4. PMID: 23558742; PMCID: PMC3664803.
+
+Quinlan AR, Hall IM. BEDTools: a flexible suite of utilities for comparing genomic features. Bioinformatics. 2010 Mar 15;26(6):841-2. doi: 10.1093/bioinformatics/btq033. Epub 2010 Jan 28. PMID: 20110278; PMCID: PMC2832824.
+
+Ramírez F, Ryan DP, Grüning B, Bhardwaj V, Kilpert F, Richter AS, Heyne S, Dündar F, Manke T. deepTools2: a next generation web server for deep-sequencing data analysis. NAR. 2016 Apr 13. doi:10.1093/nar/gkw257
+
 
 -----
 
