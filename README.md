@@ -244,11 +244,14 @@ gtffile="/scratch/alpine/erinnish@colostate.edu/DSCI512/PROJ02_ce11IndexBuild/ce
 
 ```
 
+> [!TIP]
+> For the class, these paths should all be easily found in your paths.txt file
+
 -----
 
  ## 7. Run the scripts
  
-   - Simply run the scripts by executing:
+   - On the ALPINE HPC system, simply run the scripts by executing:
 
 ```bash
 $ sbatch --array=0-17 execute_pipeline.sbatch
