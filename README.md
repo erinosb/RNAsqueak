@@ -7,8 +7,6 @@ A paired-end RNA-seq pipeline designed for the Colorado State University course 
 
 **Course Website:** [DSCI512: RNA-seq data analysis](https://github.com/erinosb/CSU-2026FA-DSCI-512_RNA_sequencing_data_analysis/tree/main)
 
-**Detailed instructions:** [Automation]()
-
 -----
 
 # Installation
@@ -31,6 +29,9 @@ $ git clone <paste path to github repository here>
 ```bash
 $ git clone <paste path to github repository here>
 ```
+
+> [!TIP]
+> For this class, you will do this within your 02_scripts subdirectory.
 
 **Explore what you obtained.**
 
@@ -109,6 +110,9 @@ $ ls
   * **01_input** - place your .fastq files and metadata file here
   * **02_scripts** - copy the scripts for this analysis to this directory
   * **03_output** - output will populate here based on date. 
+
+> [!TIP]
+> For this class, the scripts should be located in 02_scripts
 
 ----
 
