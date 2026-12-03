@@ -12,7 +12,7 @@
 #
 # Description:
 #
-# This is a very basic pipeline to clean up the files generated from RNAseq_analyzer_241117.sh
+# This is a very basic pipeline to clean up the files generated from analyze_RNAsqueak.sh
 #
 # Requires: A metadata file with two columns. The first two columns are fastq file names. 
 #           The third column is a "nickname" of each sample
