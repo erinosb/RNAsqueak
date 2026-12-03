@@ -68,12 +68,12 @@ echo -e ">>>Zipping files"
 for fastqfile in ${samples1[@]}
 do
    echo -e "gzipping ${inputdir}/${fastqfile}"
-   #gzip ${inputdir}/${fastqfile}
+   gzip ${inputdir}/${fastqfile}
 done
 for fastqfile in ${samples2[@]}
 do
    echo -e "gzipping ${inputdir}/${fastqfile}"
-   #gzip ${inputdir}${fastqfile}
+   gzip ${inputdir}/${fastqfile}
 done
 
 
