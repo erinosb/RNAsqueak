@@ -313,7 +313,8 @@ I included a script that automates the process of compressing files and deleting
 <img width="85%" alt="RNAsqueak roadmap" src="images/RNAsqueak_cleanup.png">
 </p>
 
- - Modify the “Modify this Section” part of the clean script.
+ - Modify the “Modify this Section” part of of `cleanup_RNAsqueak.sh`
+ - Optional: Toggle on the line to compress .fastq files (Lines 71 & 76) of `cleanup_RNAsqueak.sh`
  - Modify the execute_pipeline.sbatch script to 1) comment out the line that runs the RNAseq_analyzer script, 2) remove the commenting from the line that runs the cleanup script, and 3) add the metadata path to ~Line26
  - It should now look like this:
    
